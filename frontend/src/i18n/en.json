@@ -1,0 +1,24 @@
+{
+  "appName": "EWA Assistant",
+  "appSubtitle": "Electricity & Water Authority — Bahrain",
+  "placeholder": "Ask me about EWA services, bills, connections...",
+  "send": "Send",
+  "newChat": "New Chat",
+  "thinking": "Thinking...",
+  "sources": "Sources",
+  "errorMessage": "Something went wrong. Please try again.",
+  "welcomeTitle": "Welcome to EWA Assistant",
+  "welcomeSubtitle": "Your AI guide to Electricity & Water Authority services in Bahrain",
+  "suggestions": [
+    "How do I pay my EWA bill online?",
+    "How do I request a new electricity connection?",
+    "What are EWA's customer service hours?",
+    "How do I report a water leak?"
+  ],
+  "poweredBy": "Powered by LLaMA · RAG · EWA.bh",
+  "darkMode": "Dark Mode",
+  "lightMode": "Light Mode",
+  "language": "العربية",
+  "contact": "Contact EWA: 80008001",
+  "noSources": "Response generated from EWA knowledge base"
+}
